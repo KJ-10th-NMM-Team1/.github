@@ -20,7 +20,7 @@
 Dupilot 서비스의 주요 기능을 담은 시연 영상입니다.  
 영상 업로드부터 자동 더빙, 편집 기능까지 한눈에 확인해보세요!
 
-<a href="#">
+<a href="https://www.youtube.com/watch?v=84OnHslTWqE" target="_blank">
   <img src="../resource/Dupilot-Showcase-thumb.jpg" alt="Dupilot 시연 영상 보기" width="100%" />
 </a>
 
